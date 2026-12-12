@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Hail Coding | G.U.L.P Softwares</title>
+<link rel="icon" href="gulp_icon.png">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="extras.css">
+</head>
+<body>
+<div class="cur"></div><div class="cur2"></div><div class="prog"></div>
+<nav>
+  <a class="brand" href="index.html"><img src="gulp_logo_gold.png" alt="">G.U.L.P</a>
+  <button class="burger" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+  <div class="links">
+    <a href="index.html">Home</a>
+    <div class="dd"><span>Projects ▾</span><div class="menu">
+      <a href="hail-coding.html">Project Hail Coding<small>Live · Windows</small></a>
+      <a href="habit-tracker.html">Habit Tracker<small>Live · Windows</small></a>
+      <a href="auto-texter.html">Auto Texter Pro<small>Live · Desktop</small></a>
+      <a href="index.html#soon">Next project<small>1 more on the way</small></a></div></div>
+    <a href="index.html#goal">Our Goal</a><a href="index.html#releases">Releases</a><a href="#founder">Meet the Founder</a><a href="about.html">About</a>
+    <a class="holo" href="https://github.com/G-U-L-P">Download</a>
+  </div>
+</nav>
+<div class="ticker"><div id="tk"></div></div>
+
+<header class="page-hero" style="--b:url(images/p1.jpg)">
+  <div>
+    <div class="kick">A G.U.L.P Softwares project · Windows</div>
+    <h1 id="title">Hail Coding</h1>
+    <p class="lead" style="margin:0 auto">Your AI workspace. Multiple models. One continuous workflow.</p>
+    <div class="cta">
+      <a class="holo" href="https://github.com/G-U-L-P">Download</a>
+      <a class="ghost" href="https://github.com/G-U-L-P/Project---HAIL-CODING">View source code</a>
+    </div>
+  </div>
+</header>
+
+<section class="bg" style="--b:url(images/p2.jpg)">
+  <div class="rv"><h2>What it <em>does</em></h2><p class="lead">One window for every AI you use. Your conversations become files any AI can read later.</p></div>
+<div class="grid">
+    <div class="card rv"><span class="ic">🤖</span><h3>Many AIs, one window</h3><p>Use Claude, ChatGPT or any AI you add, all from the same chat screen.</p></div>
+    <div class="card rv"><span class="ic">🧠</span><h3>Context files</h3><p>A background AI turns each chat into a tidy file: summary, key facts, decisions, tone and open threads.</p></div>
+    <div class="card rv"><span class="ic">🔁</span><h3>Handoff files</h3><p>If code gets cut off by a token limit, a handoff file lets a different AI finish the job.</p></div>
+    <div class="card rv"><span class="ic">📁</span><h3>Projects</h3><p>Group chats in a project folder. Each chat keeps its context there.</p></div>
+    <div class="card rv"><span class="ic">✍️</span><h3>Writing mode</h3><p>Stack reusable filters like "First person" or "Past tense", or write your own.</p></div>
+    <div class="card rv"><span class="ic">🎨</span><h3>Make it yours</h3><p>Themes, your own background image, opacity sliders and switchable animations.</p></div>
+  </div>
+</section>
+
+<section class="bg" style="--b:url(images/p3.jpg)">
+  <div class="rv"><h2>How it <em>started</em></h2><p class="lead">It began with one frustration: being stuck with a single AI.</p></div>
+  <div class="steps rv">
+    <div>When an AI ran out of tokens, work stopped until the limit reset.</div>
+    <div>Switching to another AI meant starting from zero, with half the context lost to copy and paste.</div>
+    <div>So G.U.L.P lets you use <b>many AIs</b>, saves every chat as a <b>context file</b>, and writes a <b>handoff file</b> when code is cut off.</div>
+  </div>
+</section>
+
+<section class="bg" style="--b:url(images/p5.jpg)">
+  <div class="rv"><h2>Get <em>started</em></h2></div>
+  <div class="steps rv">
+    <div>Install <b>Python 3.10 or newer</b> from python.org and tick <b>Add python.exe to PATH</b>.</div>
+    <div>Download the project from GitHub (<b>Code</b> then <b>Download ZIP</b>) and extract it, for example to <code>C:\GULP</code>.</div>
+    <div>Double-click <b>start.bat</b>. The first run installs what it needs. Keep the black window open while you use the app.</div>
+    <div>Your browser opens at <code>http://127.0.0.1:8765</code>. Open <b>Settings</b>, paste your Claude or ChatGPT key and press <b>Save</b>.</div>
+  </div>
+</section>
+
+<section class="bg" style="--b:url(images/p4.jpg)">
+  <div class="rv"><h2>Themes and <em>tech</em></h2><p class="lead">Six built-in themes, and a simple stack with no frameworks.</p></div>
+  <div class="chips rv"><span>Abyss</span><span>Daylight</span><span>Ember</span><span>Aurora</span><span>Rose dusk</span><span>Paper</span><span>Python</span><span>FastAPI</span><span>Uvicorn</span><span>httpx</span><span>HTML · CSS · JS</span><span>Plain-file storage</span></div>
+</section>
+
+<section class="bg" style="--b:url(images/p2.jpg)">
+  <div class="rv"><h2>Good to <em>know</em></h2></div>
+  <div class="rv">
+    <details><summary>Where do my keys and chats live?</summary><p>On your own PC, as plain files in the app folder. The server only listens on your computer unless you turn on the Wi-Fi option. Keys are stored in plain text, so keep the <b>config</b>, <b>chats</b> and <b>context</b> folders and <b>Custom API keys.txt</b> out of GitHub.</p></details>
+    <details><summary>Who sees my messages?</summary><p>Your chat text is sent to the AI providers you choose and is covered by their terms. API usage is billed separately by the provider.</p></details>
+    <details><summary>Which keys should I use?</summary><p>Paid API keys give steadier access and better models. Also set a strong model as the Background AI, because it writes the context other AIs will rely on.</p></details>
+    <details><summary>What if it will not start?</summary><p>Reinstall Python with <b>Add python.exe to PATH</b> ticked. If the port is in use, G.U.L.P is probably already running, so close the other window and start again.</p></details>
+    <details><summary>Is there a warranty?</summary><p>No. It is provided "as is" and connects you to third-party AI services. You are responsible for your own use, keys, spending and the rules of the providers you connect to.</p></details>
+  </div>
+</section>
+
+<section class="bg" style="--b:url(images/p5.jpg)">
+  <div class="rv"><h2>Roadmap <em>ideas</em></h2><p class="lead">Ideas for v1.2, not promises.</p></div>
+  <div class="chips rv"><span>Automatic key switching</span><span>Auto-continue handoffs</span><span>Shared project context</span><span>Search across chats</span><span>Export to Markdown or ZIP</span><span>Token and cost counter</span><span>Phone-friendly layout</span></div>
+</section>
+
+<section id="founder" class="bg" style="--b:url(images/p3.jpg)">
+  <div class="rv"><h2>Meet the <em>founder</em></h2></div>
+  <div class="founder rv">
+    <div class="badge"><i></i><img src="gulp_logo_gold.png" alt="G.U.L.P logo"></div>
+    <div>
+      <span class="tag">Founder &amp; Owner</span>
+      <h3>Dhruv J Prakash</h3>
+      <p>G.U.L.P Softwares is an independent software development initiative founded and owned by Dhruv. We build software that is useful, customisable and enjoyable to work with, mostly in Python and C++, with a focus on practical functionality and thoughtful interfaces.</p>
+      <p style="margin-top:14px">Found a bug, have a suggestion or want to contribute? Open an <b>Issue</b> in the repository of the project concerned.</p>
+      <div class="btns" style="margin-top:26px"><a class="holo" href="https://github.com/the-dantastic-editor">The Dantastic on GitHub</a><a class="ghost" href="https://github.com/G-U-L-P">G.U.L.P on GitHub</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="final bg" style="--b:url(images/p1.jpg)">
+  <div class="rv"><h2>Never lose your <em>place</em> again</h2><p style="margin-top:30px"><a class="holo" href="https://github.com/G-U-L-P">Get it on GitHub</a></p></div>
+</section>
+
+<footer>&copy; 2026 G.U.L.P Softwares &middot; Founded and owned by <b>Dhruv J Prakash</b><br><a href="index.html">Home</a> &middot; <a href="about.html">About</a> &middot; <a href="https://github.com/G-U-L-P">GitHub</a></footer>
+<script src="site.js"></script>
+</body>
+</html>

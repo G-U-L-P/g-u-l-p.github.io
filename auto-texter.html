@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auto Texter Pro | G.U.L.P Softwares</title>
+<link rel="icon" href="gulp_icon.png">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="extras.css">
+</head>
+<body>
+<div class="cur"></div><div class="cur2"></div><div class="prog"></div>
+<nav>
+  <a class="brand" href="index.html"><img src="gulp_logo_gold.png" alt="">G.U.L.P</a>
+  <button class="burger" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+  <div class="links">
+    <a href="index.html">Home</a>
+    <div class="dd"><span>Projects ▾</span><div class="menu">
+      <a href="hail-coding.html">Project Hail Coding<small>Live · Windows</small></a>
+      <a href="habit-tracker.html">Habit Tracker<small>Live · Windows</small></a>
+      <a href="auto-texter.html">Auto Texter Pro<small>Live · Desktop</small></a>
+      <a href="index.html#soon">Next project<small>1 more on the way</small></a></div></div>
+    <a href="index.html#goal">Our Goal</a><a href="index.html#releases">Releases</a><a href="#founder">Meet the Founder</a><a href="about.html">About</a>
+    <a class="holo" href="https://github.com/G-U-L-P">Download</a>
+  </div>
+</nav>
+<div class="ticker"><div id="tk"></div></div>
+
+<header class="page-hero" style="--b:url(images/p1.jpg)">
+  <div>
+    <div class="kick">A G.U.L.P Softwares project · Desktop</div>
+    <h1 id="title">Auto Texter Pro</h1>
+    <p class="lead" style="margin:0 auto">Automating repetitive text entry, one message at a time.</p>
+    <div class="cta">
+      <a class="holo" href="https://github.com/G-U-L-P">Download</a>
+      <a class="ghost" href="https://github.com/G-U-L-P/auto_texter_universal">View source code</a>
+    </div>
+  </div>
+</header>
+
+<section class="bg" style="--b:url(images/p2.jpg)">
+  <div class="rv"><h2>Responsible <em>use</em></h2></div>
+  <div class="card warn rv"><h3>Educational and experimental only</h3><p>Auto Texter Pro is published for programming practice. The developer does not support using it for spam, harassment, disruption, or anywhere automated messaging breaks the rules or terms of a platform, organisation or workplace. It is provided "as is" and you are fully responsible for how you use it.</p></div>
+</section>
+
+<section class="bg" style="--b:url(images/p3.jpg)">
+  <div class="rv"><h2>What it <em>does</em></h2><p class="lead">A lightweight Tkinter app that types predefined messages for you.</p></div>
+<div class="grid">
+    <div class="card rv"><span class="ic">📝</span><h3>Active messages</h3><p>One message per line. Messages are picked at random and recent ones are avoided.</p></div>
+    <div class="card rv"><span class="ic">🔁</span><h3>Overuse detection</h3><p>A message used more than twice moves to the Overused list and is skipped.</p></div>
+    <div class="card rv"><span class="ic">🕘</span><h3>Message history</h3><p>Keeps a rolling list of the last 50 messages sent.</p></div>
+    <div class="card rv"><span class="ic">⌨️</span><h3>Automated typing</h3><p>PyAutoGUI types and sends the chosen message for you.</p></div>
+    <div class="card rv"><span class="ic">⏱️</span><h3>Configurable delay</h3><p>Choose how long to wait between messages.</p></div>
+    <div class="card rv"><span class="ic">😴</span><h3>Inactivity adjustment</h3><p>If the list has not changed for a while, the delay doubles automatically.</p></div>
+    <div class="card rv"><span class="ic">⏳</span><h3>Countdown timer</h3><p>See the time until the next message, updated every second.</p></div>
+    <div class="card rv"><span class="ic">▶️</span><h3>Start and Stop</h3><p>Simple buttons to begin the countdown or cancel it.</p></div>
+    <div class="card rv"><span class="ic">💾</span><h3>Remembers things</h3><p>Usage stats and overused messages are saved to <code>texter_data.json</code>.</p></div>
+  </div>
+  <div class="stats rv">
+    <div><b data-n="120">0</b><span>Seconds default delay</span></div>
+    <div><b data-n="2">0</b><span>Hours until slower mode</span></div>
+    <div><b data-n="240">0</b><span>Seconds slower delay</span></div>
+    <div><b data-n="50">0</b><span>Messages in history</span></div>
+  </div>
+</section>
+
+<section class="bg" style="--b:url(images/p5.jpg)">
+  <div class="rv"><h2>Get <em>started</em></h2></div>
+  <div class="steps rv">
+    <div>Install <b>Python 3</b>. Tkinter comes with most Python installs.</div>
+    <div>Download the project from the G.U.L.P GitHub page (Auto Texter Pro).</div>
+    <div>Install the libraries: <code>pip install pyautogui keyboard</code></div>
+    <div>Run <code>python auto_texter.py</code>, click into the text box you want to type in, then press <b>Start</b>.</div>
+  </div>
+</section>
+
+<section class="bg" style="--b:url(images/p4.jpg)">
+  <div class="rv"><h2>Built <em>with</em></h2></div>
+  <div class="chips rv"><span>Python</span><span>Tkinter</span><span>PyAutoGUI</span><span>JSON</span><span>Counter &amp; deque</span><span>Datetime</span><span>Keyboard</span></div>
+</section>
+
+<section class="bg" style="--b:url(images/p2.jpg)">
+  <div class="rv"><h2>Good to <em>know</em></h2></div>
+  <div class="rv">
+    <details><summary>How do I stop it in an emergency?</summary><p>Press <b>Stop</b>, or move the mouse to the upper-left corner of the screen. PyAutoGUI's failsafe is on and will halt the automation.</p></details>
+    <details><summary>Where does it type?</summary><p>Wherever your cursor is focused. Make sure the right window is active before the countdown ends.</p></details>
+    <details><summary>Where is my data saved?</summary><p>In a local file called <code>texter_data.json</code> next to the app: usage counts, overused messages and the last update time.</p></details>
+    <details><summary>Can I change the delay?</summary><p>The delay can be set in the app. The inactivity threshold can currently only be changed in the Python source code.</p></details>
+    <details><summary>What about the license?</summary><p>The project is independently maintained. A formal open-source license may be added in a future release.</p></details>
+    <details><summary>Is a new version planned?</summary><p>A newer version is being explored, with user-configurable defaults, better configuration management and more customisation.</p></details>
+  </div>
+</section>
+
+<section id="founder" class="bg" style="--b:url(images/p3.jpg)">
+  <div class="rv"><h2>Meet the <em>founder</em></h2></div>
+  <div class="founder rv">
+    <div class="badge"><i></i><img src="gulp_logo_gold.png" alt="G.U.L.P logo"></div>
+    <div>
+      <span class="tag">Founder &amp; Owner</span>
+      <h3>Dhruv J Prakash</h3>
+      <p>G.U.L.P Softwares is an independent software development initiative founded and owned by Dhruv. We build software that is useful, customisable and enjoyable to work with, mostly in Python and C++, with a focus on practical functionality and thoughtful interfaces.</p>
+      <p style="margin-top:14px">Found a bug, have a suggestion or want to contribute? Open an <b>Issue</b> in the repository of the project concerned.</p>
+      <div class="btns" style="margin-top:26px"><a class="holo" href="https://github.com/the-dantastic-editor">The Dantastic on GitHub</a><a class="ghost" href="https://github.com/G-U-L-P">G.U.L.P on GitHub</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="final bg" style="--b:url(images/p1.jpg)">
+  <div class="rv"><h2>Learn it, <em>responsibly</em></h2><p style="margin-top:30px"><a class="holo" href="https://github.com/G-U-L-P">Get it on GitHub</a></p></div>
+</section>
+
+<footer>&copy; 2026 G.U.L.P Softwares &middot; Founded and owned by <b>Dhruv J Prakash</b><br><a href="index.html">Home</a> &middot; <a href="about.html">About</a> &middot; <a href="https://github.com/G-U-L-P">GitHub</a></footer>
+<script src="site.js"></script>
+<script>
+var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.querySelectorAll('[data-n]').forEach(function(b){var n=+b.dataset.n,k=0;(function up(){k+=Math.max(1,n/60);if(k>=n){b.textContent=n}else{b.textContent=Math.floor(k);requestAnimationFrame(up)}})()});io2.unobserve(e.target)})},{threshold:.3});
+document.querySelectorAll('.stats').forEach(function(e){io2.observe(e)});
+</script>
+</body>
+</html>
