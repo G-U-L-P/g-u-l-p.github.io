@@ -1,5 +1,5 @@
 // Ticker text: edit here
-var news=["New release · G.U.L.P Habit Tracker v1.0 is live","Habit Tracker v1.1 in progress","Two new projects coming soon","Free · Open source · Private"];
+var news=["3 projects out now · Hail Coding, Habit Tracker, Auto Texter","Habit Tracker v1.1 in progress","One more project on the way","Free · Open source · Private"];
 var tk=document.getElementById('tk');if(tk){var t=news.map(function(n){return '<b>✦</b>'+n}).join('');tk.innerHTML=t+t}
 
 // Letter-by-letter title

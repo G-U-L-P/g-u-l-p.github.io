@@ -46,7 +46,7 @@ nav{position:fixed;top:3px;left:0;right:0;z-index:100;display:flex;align-items:c
 .ghost{padding:12px 30px;border-radius:10px;border:1px solid var(--gold);color:var(--gold2);display:inline-block;transition:.3s}
 .ghost:hover{background:var(--gold);color:#000;transform:translateY(-4px) scale(1.05);box-shadow:0 10px 30px rgba(201,164,92,.35)}
 .burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:6px 12px;font-size:18px}
-@media(max-width:820px){.burger{display:block}.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--panel);padding:10px}.links.open{display:flex}.menu{position:static;opacity:1;visibility:visible;transform:none;border:0}}
+@media(max-width:1100px){.burger{display:block}.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--panel);padding:10px}.links.open{display:flex}.menu{position:static;opacity:1;visibility:visible;transform:none;border:0}}
 
 /* TICKER */
 .ticker{position:fixed;top:66px;left:0;right:0;z-index:90;overflow:hidden;background:linear-gradient(90deg,#3a2d12,#7a5f26,#3a2d12);border-bottom:1px solid var(--gold);font-size:13px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
@@ -118,6 +118,7 @@ footer{padding:50px 6vw;text-align:center;color:var(--mut);border-top:1px solid 
 footer b{color:var(--gold2);font-weight:400;letter-spacing:.1em}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.rv{opacity:1;transform:none}}
 </style>
+<link rel="stylesheet" href="extras.css">
 </head>
 <body>
 <div class="cur"></div><div class="cur2"></div><div class="prog"></div>
@@ -127,17 +128,13 @@ footer b{color:var(--gold2);font-weight:400;letter-spacing:.1em}
   <button class="burger" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
   <div class="links">
     <a href="index.html">Home</a>
-    <div class="dd"><span>Projects ▾</span>
-      <div class="menu">
-        <a href="habit-tracker.html">Habit Tracker<small>Live · Windows</small></a>
-        <a href="#soon">Next project<small>Coming soon</small></a>
-        <a href="#soon">More to come<small>Stay tuned</small></a>
-      </div>
-    </div>
-    <a href="#goal">Our Goal</a>
-    <a href="#releases">Releases</a>
-    <a href="about.html">About</a>
-    <a class="holo" href="https://github.com/G-U-L-P/habit_tracker_pro/releases/">Download</a>
+    <div class="dd"><span>Projects ▾</span><div class="menu">
+      <a href="#proj-hail">Project Hail Coding<small>Live · Windows</small></a>
+      <a href="habit-tracker.html">Habit Tracker<small>Live · Windows</small></a>
+      <a href="#proj-texter">Auto Texter Pro<small>Live · Desktop</small></a>
+      <a href="#soon">Next project<small>1 more on the way</small></a></div></div>
+    <a href="#goal">Our Goal</a><a href="#releases">Releases</a><a href="#founder">Meet the Founder</a><a href="about.html">About</a>
+    <a class="holo" href="https://github.com/G-U-L-P">Download</a>
   </div>
 </nav>
 
@@ -151,7 +148,7 @@ footer b{color:var(--gold2);font-weight:400;letter-spacing:.1em}
     <div class="type"><i id="tw"></i></div>
     <div class="cta">
       <a class="holo" href="#releases">Explore Projects</a>
-      <a class="ghost" href="habit-tracker.html">Meet the Habit Tracker</a>
+      <a class="ghost" href="#founder">Meet the Founder</a>
     </div>
     <div class="orbs"><div class="orb"></div><div class="orb"></div><div class="orb"></div></div>
   </div>
@@ -168,7 +165,7 @@ footer b{color:var(--gold2);font-weight:400;letter-spacing:.1em}
     <div class="card rv"><span class="tag">04</span><h3>Open</h3><p>Source code on GitHub, free for everyone to read and learn from.</p></div>
   </div>
   <div class="stats rv">
-    <div><b data-n="1">0</b><span>App launched</span></div>
+    <div><b data-n="3">0</b><span>Apps launched</span></div>
     <div><b data-n="7">0</b><span>Built-in themes</span></div>
     <div><b data-n="0">0</b><span>Accounts needed</span></div>
     <div><b data-n="100" data-s="%">0</b><span>Local data</span></div>
@@ -176,15 +173,11 @@ footer b{color:var(--gold2);font-weight:400;letter-spacing:.1em}
 </section>
 
 <section id="releases" class="bg" style="--b:var(--img-launch)">
-  <div class="rv"><h2>Latest <em>release</em></h2></div>
-  <div class="split">
-    <div class="rv">
-      <span class="tag live">Live now · v1.0</span>
-      <h2 style="margin-top:18px">G.U.L.P Habit Tracker</h2>
-      <p class="lead">A stylish, fully customisable habit tracker for Windows. Streaks, a heatmap, weekly insights, ready-made habit packs, 7 themes and your own backgrounds.</p>
-      <p style="margin-top:28px"><a class="holo" href="https://github.com/G-U-L-P/habit_tracker_pro/releases/">Download for Windows</a> &nbsp; <a class="ghost" href="habit-tracker.html">Learn more</a></p>
-    </div>
-    <div class="shot rv"></div>
+  <div class="rv"><h2>Our <em>projects</em></h2><p class="lead">Three apps are out now. Each one is free, open source and keeps your data on your own computer.</p></div>
+  <div class="grid">
+    <div class="card rv" id="proj-hail"><span class="tag live">Live · Windows</span><h3 style="margin-top:14px">Project Hail Coding</h3><p>Your AI workspace: multiple models, one continuous workflow. A local chat app that brings Claude, ChatGPT and custom AI endpoints together, carries context between them and lets you keep coding when a model hits its token limit.</p><div class="btns"><a class="ghost" href="https://github.com/G-U-L-P/Project---HAIL-CODING">Source code</a><span class="soon">Website coming soon</span></div></div>
+    <div class="card rv" id="proj-habit"><span class="tag live">Live · Windows</span><h3 style="margin-top:14px">G.U.L.P Habit Tracker</h3><p>Build habits, track progress, stay consistent. A stylish, fully customisable tracker with streaks, heatmaps, habit packs, 7 themes and your own backgrounds.</p><div class="btns"><a class="holo" href="habit-tracker.html">Learn more</a><a class="ghost" href="https://github.com/G-U-L-P/habit_tracker_pro">Source code</a></div></div>
+    <div class="card rv" id="proj-texter"><span class="tag live">Live · Desktop</span><h3 style="margin-top:14px">Auto Texter Pro</h3><p>Automating repetitive text entry, one message at a time. A Python desktop app to organise predefined messages and automate text entry at set intervals.</p><p class="note">For educational and experimental use. Respect the rules of the platforms you use.</p><div class="btns"><a class="ghost" href="https://github.com/G-U-L-P/auto_texter_universal">Source code</a><span class="soon">Website coming soon</span></div></div>
   </div>
 </section>
 
@@ -192,14 +185,27 @@ footer b{color:var(--gold2);font-weight:400;letter-spacing:.1em}
   <div class="rv"><h2>Coming <em>soon</em></h2><p class="lead">Something is always brewing in the lab. Here is a peek at what is next.</p></div>
   <div class="grid">
     <div class="card rv"><span class="tag">In progress</span><div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><h3>Habit Tracker v1.1</h3><p>Smoother updates, safer data storage and more polish.</p></div>
-    <div class="card rv"><span class="tag">Unannounced</span><div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><h3>Project #2</h3><p>Details coming soon. Watch the ticker above.</p></div>
-    <div class="card rv"><span class="tag">Unannounced</span><div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><h3>Project #3</h3><p>Still under wraps.</p></div>
+    <div class="card rv"><span class="tag">Unannounced</span><div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><h3>1 more project on the way</h3><p>Details coming soon. Watch the ticker above.</p></div>
+  </div>
+</section>
+
+<section id="founder" class="bg" style="--b:url(images/p3.jpg)">
+  <div class="rv"><h2>Meet the <em>founder</em></h2></div>
+  <div class="founder rv">
+    <div class="badge"><i></i><img src="gulp_logo_gold.png" alt="G.U.L.P logo"></div>
+    <div>
+      <span class="tag">Founder &amp; Owner</span>
+      <h3>Dhruv J Prakash</h3>
+      <p>G.U.L.P Softwares is an independent software development initiative founded and owned by Dhruv. We build software that is useful, customisable and enjoyable to work with, mostly in Python and C++, with a focus on practical functionality and thoughtful interfaces.</p>
+      <p style="margin-top:14px">Found a bug, have a suggestion or want to contribute? Open an <b>Issue</b> in the repository of the project concerned.</p>
+      <div class="btns" style="margin-top:26px"><a class="holo" href="https://github.com/the-dantastic-editor">The Dantastic on GitHub</a><a class="ghost" href="https://github.com/G-U-L-P">G.U.L.P on GitHub</a></div>
+    </div>
   </div>
 </section>
 
 <section class="final bg" style="--b:var(--img-cta)">
   <div class="rv"><h2>Ready to <em>try it</em>?</h2><p class="lead" style="margin:0 auto 34px">Free, open and made with care.</p>
-  <a class="holo" href="https://github.com/G-U-L-P/habit_tracker_pro/releases/">Get the Habit Tracker</a></div>
+  <a class="holo" href="https://github.com/G-U-L-P">Explore G.U.L.P on GitHub</a></div>
 </section>
 
 <footer>&copy; 2026 G.U.L.P Softwares &middot; Founded and owned by <b>Dhruv J Prakash</b><br>
@@ -209,7 +215,7 @@ footer b{color:var(--gold2);font-weight:400;letter-spacing:.1em}
 <script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.clouds.min.js"></script>
 <script>
 // Edit the ticker text here
-var news=["New release · G.U.L.P Habit Tracker v1.0 is live","Habit Tracker v1.1 in progress","Two new projects coming soon","Free · Open source · Private"];
+var news=["3 projects out now · Hail Coding, Habit Tracker, Auto Texter","Habit Tracker v1.1 in progress","One more project on the way","Free · Open source · Private"];
 var t=news.map(function(n){return '<b>✦</b>'+n}).join('');document.getElementById('tk').innerHTML=t+t;
 
 // Letter-by-letter title
@@ -234,7 +240,7 @@ addEventListener('mousemove',function(e){x=e.clientX;y=e.clientY;c1.style.left=x
 document.querySelectorAll('a,button,.card').forEach(function(e){e.addEventListener('mouseenter',function(){c2.classList.add('big')});e.addEventListener('mouseleave',function(){c2.classList.remove('big')})});
 
 // Vanta clouds (runs only in the hero; falls back to the gradient)
-try{if(window.VANTA&&!matchMedia('(prefers-reduced-motion:reduce)').matches){VANTA.CLOUDS({el:'#vanta',mouseControls:true,touchControls:true,skyColor:0x78c6df,cloudColor:0xc9d8f2,cloudShadowColor:0x1b3354,sunColor:0xffa24c,sunGlareColor:0xff6633,sunlightColor:0xffb06a,speed:.8,scale:3,scaleMobile:6})}}catch(e){}
+try{if(window.VANTA&&!matchMedia('(prefers-reduced-motion:reduce)').matches){VANTA.CLOUDS({el:'#vanta',mouseControls:true,touchControls:true,skyColor:0x2a5878,cloudColor:0x7f95b8,cloudShadowColor:0x0e1c30,sunColor:0xffa24c,sunGlareColor:0xff6633,sunlightColor:0xffb06a,speed:.8,scale:3,scaleMobile:6})}}catch(e){}
 </script>
 </body>
 </html>
