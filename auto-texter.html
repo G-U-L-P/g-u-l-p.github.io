@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="site.css">
 <link rel="stylesheet" href="extras.css">
 </head>
-<body>
+<body class="fx" data-fx="rain">
 <div class="cur"></div><div class="cur2"></div><div class="prog"></div>
 <nav>
   <a class="brand" href="index.html"><img src="gulp_logo_gold.png" alt="">G.U.L.P</a>
@@ -27,7 +27,8 @@
 <div class="ticker"><div id="tk"></div></div>
 
 <header class="page-hero" style="--b:url(images/p1.jpg)">
-  <div>
+  <svg class="ring" viewBox="0 0 300 300" aria-hidden="true"><defs><path id="rc" d="M150,150 m-120,0 a120,120 0 1,1 240,0 a120,120 0 1,1 -240,0"/></defs><circle cx="150" cy="150" r="136"/><text><textPath href="#rc" textLength="754" lengthAdjust="spacing">Auto Texter Pro · One message at a time · Educational use only · </textPath></text></svg>
+    <div>
     <div class="kick">A G.U.L.P Softwares project · Desktop</div>
     <h1 id="title">Auto Texter Pro</h1>
     <p class="lead" style="margin:0 auto">Automating repetitive text entry, one message at a time.</p>
@@ -110,6 +111,7 @@
 </section>
 
 <footer>&copy; 2026 G.U.L.P Softwares &middot; Founded and owned by <b>Dhruv J Prakash</b><br><a href="index.html">Home</a> &middot; <a href="about.html">About</a> &middot; <a href="https://github.com/G-U-L-P">GitHub</a></footer>
+<script src="fx.js"></script>
 <script src="site.js"></script>
 <script>
 var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.querySelectorAll('[data-n]').forEach(function(b){var n=+b.dataset.n,k=0;(function up(){k+=Math.max(1,n/60);if(k>=n){b.textContent=n}else{b.textContent=Math.floor(k);requestAnimationFrame(up)}})()});io2.unobserve(e.target)})},{threshold:.3});

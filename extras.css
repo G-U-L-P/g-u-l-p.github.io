@@ -45,3 +45,13 @@ code{background:rgba(201,164,92,.14);padding:2px 8px;border-radius:6px;color:var
 /* 4. Glow line */
 .glowline{height:1px;margin:40px auto 0;max-width:420px;background:linear-gradient(90deg,transparent,var(--gold2),transparent);box-shadow:0 0 14px var(--gold);animation:gl 3s ease-in-out infinite}
 @keyframes gl{50%{opacity:.35}}
+
+/* 5. Animated project-page backgrounds (fx.js) */
+body.fx .bg{background:linear-gradient(rgba(7,8,13,.4),rgba(7,8,13,.62))}
+body.fx .page-hero{background:linear-gradient(rgba(7,8,13,.15),rgba(7,8,13,.1) 55%,rgba(7,8,13,.45))}
+body.fx footer{background:rgba(7,8,13,.65)}
+.page-hero>div{position:relative;z-index:2}
+#title.long{font-size:clamp(28px,6vw,78px)}
+.page-hero .ring{position:absolute;left:50%;top:52%;width:min(90vw,70vh,720px);aspect-ratio:1;translate:-50% -50%;z-index:1;opacity:.32;animation:spin 60s linear infinite;pointer-events:none}
+.ring text{font-size:13px;letter-spacing:3px;fill:var(--gold2);font-family:Georgia,serif;text-transform:uppercase}
+.ring circle{fill:none;stroke:var(--gold);stroke-opacity:.4;stroke-dasharray:2 7}
