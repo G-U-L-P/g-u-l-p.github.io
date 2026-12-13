@@ -9,5 +9,5 @@ A simple site that presents our apps and links to their downloads.
 The pages are plain `.html` files. Change the text, save, and the site updates in a minute or two.
 
 ## Copyright
-© 2026 G.U.L.P Softwares. Founded and owned by **Dhruv J Prakash**.
+© 2026 G.U.L.P Softwares. Founded and owned by **Danny**.
 Released under the MIT License (see `LICENSE`).
